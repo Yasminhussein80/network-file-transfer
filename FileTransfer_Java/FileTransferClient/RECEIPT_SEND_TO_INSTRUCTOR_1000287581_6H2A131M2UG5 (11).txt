@@ -1,0 +1,43 @@
+═══════════════════════════════════════
+  SUBMISSION RECEIPT
+  Computer Networks Lab Exam
+  Faculty of Computers & Information
+  Mansoura University
+═══════════════════════════════════════
+  Name:        yasmin hussein hassan
+  ID:          1000287581
+  Dept:        IS
+  Session ID:  6H2A131M2UG5
+  Time used:   28m 48s
+  Submitted:   Manual
+───────────────────────────────────────
+  MCQ Score:   7/7
+  Code Score:  Pending instructor review
+  Total:       Pending
+
+───────────────────────────────────────
+  CODE ANSWERS:
+
+  Q1 (http, 2pts):
+  private static void send 404(printwriter out){
+      string body = "not found ";
+      out.print("http/1.1 404 not found /r /n")
+      out.print("connect type : text plain /r /n")
+      out.print("connect length: body length()+ /r /n")
+      out.print( /r /n)
+      out.print( body);
+      
+      }
+
+  Q7 (ws, 2pts):
+  private static void()
+
+  Q10 (ws, 2pts):
+  public void on message(websocket com, string message )
+  system.out.println(ws)+com getremote socket address("" ; message) 
+
+───────────────────────────────────────
+  Your answers are saved in your browser.
+  If you see this receipt — email it to
+  your instructor immediately.
+═══════════════════════════════════════
